@@ -1374,3 +1374,6 @@ sqlite3.OperationalError: database is locked
 2026-12-03 10:06:55,486 WARNING hermes_cli.web_server: Binding to 0.0.0.0 with --insecure — the dashboard has no robust authentication. Only use on trusted networks.
 2026-12-03 10:07:08,691 WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
 2026-12-03 10:07:08,693 WARNING gateway.run: No messaging platforms enabled.
+2026-12-03 10:37:24,100 WARNING hermes_cli.web_server: Binding to 0.0.0.0 with --insecure — the dashboard has no robust authentication. Only use on trusted networks.
+2026-12-03 10:37:37,419 WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
+2026-12-03 10:37:37,421 WARNING gateway.run: No messaging platforms enabled.
