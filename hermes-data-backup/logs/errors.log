@@ -1524,3 +1524,14 @@ sqlite3.OperationalError: database is locked
 2026-12-21 14:34:18,299 WARNING hermes_cli.web_server: Binding to 0.0.0.0 with --insecure — the dashboard has no robust authentication. Only use on trusted networks.
 2026-12-21 14:34:30,909 WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
 2026-12-21 14:34:30,911 WARNING gateway.run: No messaging platforms enabled.
+2026-12-21 14:49:02,006 WARNING hermes_cli.web_server: Binding to 0.0.0.0 with --insecure — the dashboard has no robust authentication. Only use on trusted networks.
+2026-12-21 14:49:16,207 WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
+2026-12-21 14:49:16,209 WARNING gateway.run: No messaging platforms enabled.
+2026-12-21 14:49:21,313 ERROR gateway.run: kanban dispatcher: tick failed on board default
+Traceback (most recent call last):
+  File "/opt/hermes/gateway/run.py", line 3878, in _tick_once_for_board
+    conn = _kb.connect(board=slug)
+  File "/opt/hermes/hermes_cli/kanban_db.py", line 920, in connect
+    conn.execute("PRAGMA journal_mode=WAL")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked
